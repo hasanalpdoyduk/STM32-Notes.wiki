@@ -1,0 +1,1 @@
+Most of the notes are relevant with the STM32F4 Discovery Board architecture. After chapter 10 (HAL Drivers), the notes are relevant with the NUCLEO-F446RE board. 
