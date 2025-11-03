@@ -1,50 +1,50 @@
-- Compiler & Build
-    - Compilation Stages
-    - Compilation Types
-        - Cross Compilation
-        - Native Compilation
-    - 1.3. Start-up File
-    - 1.4. Linker Scripts
-    - 1.5. Optimization
-    - 1.6. Device Header
-- 2. Portable C for Embedded
-    - 2.1. Data Types
-        - 2.1.1. Integers
-        - 2.1.2. Floats
-        - 2.1.3. stdint.h
-    - 2.2. Variables & Scopes
-    - 2.3. Type Casting
-        - 2.3.1. Implicit Casting
-        - 2.3.2. Explicit Casting
-    - 2.4. Qualifiers
-        - 2.4.1. const
-        - 2.4.2 volatile
-        - 2.4.3. const and volatile
-    - 2.5. Arrays & Strings
-        - 2.5.1. Arrays
-        - 2.5.2. Strings
-    - 2.6. Pointers
-    - 2.7. Pre-processor Directives
-        - 2.7.1. Macros
-        - 2.7.2. Includes
-        - 2.7.3. Conditional Compilation Directives
-        - 2.7.4. Other Directives
-    - 2.8. Decision Making
-    - 2.9. Looping
-    - 2.10. Functions
-    - 2.11. Storage Class Specifiers
-        - 2.11.1. Static
-        - 2.11.2. Extern
-    - 2.12. Bit Masking
-        - 2.12.1. Testing of Bits
-        - 2.12.2. Setting of Bits
-        - 2.12.3. Clearing of Bits
-        - 2.12.4. Toggling the Bits
-        - 2.12.5. Extraction of Bits
-- 3. Data Structures
-    - 3.1. Structures
-        - 3.1.1. Typedef
-        - 3.1.2. Alignment and Packed
-    - 3.2. Bit-fields
-    - 3.3. Unions
-- 4. Debugging on ARM C
+- [Compiler & Build](#compiler--build)
+    - [Compilation Stages](#compilation-stages)
+    - [Compilation Types](#compilation-types)
+        - [Cross Compilation](#cross-compilation)
+        - [Native Compilation](#native-compilation)
+    - [Start-up File](#start-up-file)
+    - [Linker Scripts](#linker-scripts)
+    - [Optimization](#optimization)
+    - [Device Header](#device-header)
+- [Portable C for Embedded](#portable-c-for-embedded)
+    - [Data Types](#data-types)
+        - [Integers](#integers)
+        - [Floats](#floats)
+        - [stdint.h](#stdinth)
+    - [Variables & Scopes](#variables--scopes)
+    - [Type Casting](#type-casting)
+        - [Implicit Casting](#implicit-casting)
+        - [Explicit Casting](#explicit-casting)
+    - [Qualifiers](#qualifiers)
+        - [const](#const)
+        - [volatile](#volatile)
+        - [const and volatile](#const-and-volatile)
+    - [Arrays & Strings](#arrays--strings)
+        - [Arrays](#arrays)
+        - [Strings](#strings)
+    - [Pointers](#pointers)
+    - [Pre-processor Directives](#pre-processor-directives)
+        - [Macros](#macros)
+        - [Includes](#includes)
+        - [Conditional Compilation Directives](#conditional-compilation-directives)
+        - [Other Directives](#other-directives)
+    - [Decision Making](#decision-making)
+    - [Looping](#looping)
+    - [Functions](#functions)
+    - [Storage Class Specifiers](#storage-class-specifiers)
+        - [Static](#static)
+        - [Extern](#extern)
+    - [Bit Masking](#bit-masking)
+        - [Testing of Bits](#testing-of-bits)
+        - [Setting of Bits](#setting-of-bits)
+        - [Clearing of Bits](#clearing-of-bits)
+        - [Toggling the Bits](#toggling-the-bits)
+        - [Extraction of Bits](#extraction-of-bits)
+- [Data Structures](#data-structures)
+    - [Structures](#structures)
+        - [Typedef](#typedef)
+        - [Alignment and Packed](#alignment-and-packed)
+    - [Bit-fields](#bit-fields)
+    - [Unions](#unions)
+- [Debugging on ARM C](#debugging-on-arm-c)
